@@ -18,6 +18,9 @@ int main (int argc, char* argv[]) {
     return EX_USAGE;
   } else if (argc == 2) {
     clifford.runFile(argv[1]);
+    if (clifford.getHadError()) {
+      return EX_DATAERR;
+    }
   } else {
     clifford.runRepl();
   }
