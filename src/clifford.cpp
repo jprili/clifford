@@ -15,5 +15,11 @@ void Clifford::runFile(std::string filename) {
 }
 
 void Clifford::runRepl() {
-  std::cout << "repl" << std::endl;
+  while (1) {
+    std::cout << "> ";
+    std::string line;
+    std::getline(std::cin, line);
+    if (line == "") break;
+    std::cout << line << std::endl;
+  }
 }
