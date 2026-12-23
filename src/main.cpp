@@ -10,8 +10,8 @@
 
 #include "clifford/clifford.hpp"
 
-int main (int argc, char *argv[]) {
-  Clifford clifford = Clifford();
+int main (int argc, char* argv[]) {
+  Clifford clifford;
 
   if (argc > 2) {
     std::cout << "Usage: clifford_repl <filename>" << std::endl;
