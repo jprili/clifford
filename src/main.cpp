@@ -1,7 +1,7 @@
 /**
  * Entry point of the interpreter.
  * Usage:
- *  clifford <filename>
+ *  clifford_repl <filename>
  */
 
 #include <iostream>
@@ -10,7 +10,7 @@
 
 int main (int argc, char *argv[]) {
   if (argc > 1) {
-    std::cout << "Usage: clifford <filename>" << std::endl;
+    std::cout << "Usage: clifford_repl <filename>" << std::endl;
     return EX_USAGE;
   } else if (argc == 1) {
     // runFile(argv[0]);
