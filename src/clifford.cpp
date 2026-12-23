@@ -3,16 +3,15 @@
 Clifford::Clifford() {}
 
 void Clifford::runFile(std::string filename) {
-  std::string text;
   std::ifstream inputFile(filename);
-  if (!inputFile) {
+  if (!inputFile.is_open()) {
     std::cerr << "Error opening \"" << filename << "\"." << std::endl;
     return;
   }
-  while (std::getline(inputFile, text)) {
-    std::cout << text << std::endl;
-  }
-  inputFile.close();
+
+  std::stringstream sstr;
+  inputFile >> sstr.rdbuf();
+  std::cout << sstr.str();
 }
 
 void Clifford::runRepl() {
