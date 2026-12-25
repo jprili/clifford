@@ -31,13 +31,13 @@ bool Clifford::getHadError() {
 }
 
 void Clifford::report(
-    TokenLocation& loc, 
+    std::size_t loc, 
     std::string where, 
     std::string msg
 ) {
   std::cout 
     << "[line " 
-    << loc.line 
+    << loc 
     << "] Error (" 
     << where 
     << "): " 
@@ -48,7 +48,7 @@ void Clifford::report(
 }
 
 void Clifford::error(
-    TokenLocation& loc, 
+    std::size_t loc, 
     std::string msg
 ) {
   this->report(loc, "", msg);
