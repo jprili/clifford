@@ -6,6 +6,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_library(${PROJECT_NAME}
   src/clifford.cpp
+  src/token.cpp
 )
 
 target_include_directories(${PROJECT_NAME}
